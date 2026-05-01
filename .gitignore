@@ -1,6 +1,7 @@
 .vscode
 .idea
 build
+build-docker
 unused
 gen_build.bat
 fs/
